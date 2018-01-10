@@ -34,11 +34,3 @@ The UMI analysis module performs four operations:
 ## 7. Library complexity estimation
 
 Library complexity is estimated useing the `preseq` package. Additional information on how to properly setup `preseq` are available in `INSTALL.md`.
-
-## 8. Bin
-
-Divides both cutsite list and genome into (non-)overlapping bins and generates a table with row counts and statistics.
-
-## 9. Plot
-
-Produces plots based on the binarized table.
